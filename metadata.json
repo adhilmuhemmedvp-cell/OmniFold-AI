@@ -1,0 +1,6 @@
+{
+  "name": "AI Folder & Link Transfer",
+  "description": "Tech exhibition prototype demonstrating seamless AI-assisted folder and link transfers from Laptop A to Laptop B via an AI Cloud Relay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
